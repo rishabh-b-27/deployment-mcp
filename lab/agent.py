@@ -13,7 +13,7 @@ def main():
     command = shutil.which("codex")
     if not command:
         raise SystemExit(
-            "Install Codex CLI or use the stdio configuration in lab/README.md."
+            "Install Codex CLI or use the stdio configuration in README.md."
         )
     config = (
         "mcp_servers.deployments={command="
